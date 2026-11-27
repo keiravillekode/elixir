@@ -16,5 +16,6 @@
       ".meta/exemplar.ex"
     ]
   },
+  "icon": "fibonacci-iterator",
   "blurb": "Learn about streams by generating the Lucas number sequence."
 }

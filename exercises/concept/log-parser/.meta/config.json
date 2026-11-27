@@ -16,5 +16,6 @@
   "forked_from": [
     "go/parsing-log-files"
   ],
+  "icon": "parsing-log-files",
   "blurb": "Learn about regular expressions by parsing logs."
 }
